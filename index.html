@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Design Co.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav role="navigation" aria-label="Main Navigation" class="navbar">
+      <div class="logo">
+        <img src="images/AD.png" alt="Accessible Design Co. Logo" style="max-width: 30px; height: auto;">
+        <span>Accessible Design Co.</span>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="menu-toggle" aria-label="Toggle navigation menu">&#9776;</button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Welcome to Accessible Design Co.</h1>
+      <p>We build web experiences that everyone can use, anywhere.</p>
+      <a href="#contact" class="hero-button">Get in Touch</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Us</h2>
+      <p>We specialize in creating responsive and accessible websites that follow best practices in design and usability.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section" aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Services</h2>
+      <div class="services-grid">
+        <article class="service">
+          <img src="images/WD.png" alt="Web Design Icon" class="service-image">
+          <h3>Web Design</h3>
+          <p>Beautiful, responsive websites designed with accessibility in mind.</p>
+        </article>
+        <article class="service">
+          <img src="images/UX.png" alt="UX Research Icon" class="service-image" style>
+          <h3>UX Research</h3>
+          <p>We analyze user behavior to make interfaces intuitive for everyone.</p>
+        </article>
+        <article class="service">
+          <img src="images/AUD.png" alt="Accessibility Audit Icon" class="service-image">
+          <h3>Accessibility Audit</h3>
+          <p>Comprehensive accessibility evaluations to ensure WCAG compliance.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <form>
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your Name" required aria-required="true">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Your Email" required aria-required="true">
+
+        <label for="subject">Subject</label>
+        <input id="subject" type="text" placeholder="Subject" required aria-required="true">
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Your Message" required aria-required="true"></textarea>
+
+        <button type="submit" class="contact-submit-button">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Accessible Design Co. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="#" aria-label="Visit our Facebook page">Facebook</a></li>
+      <li><a href="#" aria-label="Visit our Instagram page">Instagram</a></li>
+      <li><a href="#" aria-label="Visit our LinkedIn page">LinkedIn</a></li>
+      <li><a href="#" aria-label="Visit our Twitter page">Twitter</a></li>
+    </ul>
+  </footer>
+
+  <!-- Mobile Nav Toggle Script -->
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
