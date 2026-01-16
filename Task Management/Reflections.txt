@@ -1,0 +1,12 @@
+ne of the main challenges I faced during this project was managing task updates while keeping the user interface in sync with the underlying data. 
+In particular, handling overdue tasks required careful consideration of date comparisons and ensuring that completed tasks were not incorrectly marked as overdue. 
+I solved this by creating a dedicated function to check deadlines and calling it whenever tasks were rendered.
+
+
+Another challenge was filtering tasks by both category and status at the same time. 
+I approached this by using conditional checks inside the render function so that only tasks matching the selected filters would display. 
+Breaking the project into small, focused functions helped keep the code readable and easier to debug.
+
+
+If I had more time, I would improve the user interface by adding better visual feedback, such as icons or color-coded status badges.
+I would also add the ability to edit or delete tasks, which would make the app more practical for real-world use.
